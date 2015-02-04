@@ -3,3 +3,10 @@
 * Started [visEditor project](https://github.com/curran/visEditor)
 * Set up Grunt and Mocha for unit testing.
 * Added [configDiff module](http://curran.github.io/visEditor/docs/configDiff.html) and [configDiff unit tests](https://github.com/curran/visEditor/blob/gh-pages/tests/configDiffTests.js).
+* Next steps:
+  * nested box layout algorithm
+  * runtime environment
+  * dummy vis plugin
+  * layout plugin
+  * editor plugin
+  * links plugin
