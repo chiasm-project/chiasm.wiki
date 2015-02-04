@@ -1,6 +1,7 @@
 ### 2/4/15
 
 * Added Docco to Gulp build
+* Added computeLayout module for nested box layout, and unit tests for it
 
 ### 2/3/15
 
