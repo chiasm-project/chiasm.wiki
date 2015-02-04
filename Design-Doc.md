@@ -1,1 +1,0 @@
-# VisEditor Design Document
