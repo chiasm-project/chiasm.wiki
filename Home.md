@@ -1,3 +1,7 @@
+### 2/4/15
+
+* Added Docco to Gulp build
+
 ### 2/3/15
 
 * Started [visEditor project](https://github.com/curran/visEditor)
