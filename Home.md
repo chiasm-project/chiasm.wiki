@@ -1,6 +1,7 @@
 ### 2/5/15
 
 * Added [runtime module](http://curran.github.io/visEditor/docs/runtime.html) and [its unit tests](https://github.com/curran/visEditor/blob/gh-pages/tests/runtimeTest.js).
+* Updated [design document](https://github.com/curran/visEditor).
 
 ### 2/4/15
 
