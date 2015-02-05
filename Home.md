@@ -1,3 +1,7 @@
+### 2/5/15
+
+* Added [runtime module](http://curran.github.io/visEditor/docs/runtime.html) and [its unit tests](https://github.com/curran/visEditor/blob/gh-pages/tests/runtimeTest.js).
+
 ### 2/4/15
 
 * Added [computeLayout module](http://curran.github.io/visEditor/docs/computeLayout.html) for nested box layout, and [unit tests for it](https://github.com/curran/visEditor/blob/gh-pages/tests/computeLayoutTest.js)
