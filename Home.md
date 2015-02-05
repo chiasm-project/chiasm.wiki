@@ -1,6 +1,6 @@
 ### 2/4/15
 
-* Added computeLayout module for nested box layout, and unit tests for it
+* Added [computeLayout module](http://curran.github.io/visEditor/docs/computeLayout.html) for nested box layout, and [unit tests for it](https://github.com/curran/visEditor/blob/gh-pages/tests/computeLayoutTest.js)
 * Added Docco and JSHint steps to Gulp build
 
 ### 2/3/15
