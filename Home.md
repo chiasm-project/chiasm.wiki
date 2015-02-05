@@ -2,6 +2,8 @@
 
 * Added [computeLayout module](http://curran.github.io/visEditor/docs/computeLayout.html) for nested box layout, and [unit tests for it](https://github.com/curran/visEditor/blob/gh-pages/tests/computeLayoutTest.js)
 * Added Docco and JSHint steps to [Gulp build](https://github.com/curran/visEditor/blob/gh-pages/gulpfile.js)
+* Added runtime diagram to design doc.
+![Runtime Diagram](http://curran.github.io/visEditor/images/Runtime.png)
 
 ### 2/3/15
 
