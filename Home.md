@@ -1,3 +1,6 @@
+### 2/6/15
+* Added DOM support in runtime and related tests.
+
 ### 2/5/15
 
 * Added [runtime module](http://curran.github.io/visEditor/docs/runtime.html) and [its unit tests](https://github.com/curran/visEditor/blob/gh-pages/tests/runtimeTest.js).
