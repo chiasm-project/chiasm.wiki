@@ -1,3 +1,9 @@
+### 2/8/15
+* Cleaned up code, got CodeMirror working with config editor.
+
+### 2/7/15
+* Started config editor, added unit tests.
+
 ### 2/6/15
 * Added DOM support in runtime and related tests.
 
