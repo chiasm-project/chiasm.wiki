@@ -74,6 +74,17 @@ define(["model"], function (Model){
 });
 ```
 
+## Plugin Property Conventions
+
+The above plugin guide is generic, but Chiasm expects certain properties to be used in certain ways. Here is a list of common properties and their uses.
+
+ * `container` The DOM element that will contain the visualization. Plugins can assume that this value will be set only once.
+ * `svg` The SVG element appended as a child to `container`
+ * `margin` An object representing a margin (see [D3 margin convention](http://bl.ocks.org/mbostock/3019563))
+ * `box` An object with (x, y, width, height) that represents the outer rectangle containing the visualization.
+ * `g` The SVG group appended as a child to `svg` that is transformed according to `margin`.
+ * `data` The array of objects resulting from parsing a data table.
+
 ## Glossary
 
 The following terms have a precise meaning within the Chiasm project.
