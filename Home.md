@@ -1,6 +1,9 @@
 # API Documentation
 
-This documentation centers around how to create and use Chiasm plugins. If you'd like to see another topic covered in this style, or have any questions in general, please feel free to [https://github.com/curran/chiasm/issues](create an issue), or send a message to the [Chiasm Google Group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/chiasm-viz).
+This documentation centers around how to create and use Chiasm plugins. If you'd like to see another topic covered in this style, or have any questions in general, please feel free to
+
+ * [create an issue](https://github.com/curran/chiasm/issues), or
+ * send a message to the [Chiasm Google Group](https://groups.google.com/forum/?hl=en&fromgroups#!forum/chiasm-viz)
 
 ## Creating Plugins
 
