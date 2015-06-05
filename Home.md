@@ -85,6 +85,8 @@ The above plugin guide is generic, but Chiasm expects certain properties to be u
  * `g` The SVG group appended as a child to `svg` that is transformed according to `margin`.
  * `data` The array of objects resulting from parsing a data table.
 
+From here, you can dive deeper and check out the [dummyVis plugin](https://github.com/curran/chiasm/blob/gh-pages/src/plugins/dummyVis.js), which is an example that implements a placeholder for visualizations based on [D3.js](d3js.org).
+
 ## Glossary
 
 The following terms have a precise meaning within the Chiasm project.
