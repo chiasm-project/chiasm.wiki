@@ -7,7 +7,7 @@ This documentation centers around how to create and use Chiasm plugins. If you'd
 
 ## Creating Plugins
 
-Defining a basic plugin is as simple as creating an AMD module that returns a [Model](https://github.com/curran/model). See [runtime unit tests](https://github.com/curran/chiasm/blob/gh-pages/client/tests/runtimeTest.js) for examples of simple plugins.
+Defining a basic plugin is as simple as creating an AMD module that returns a [Model](https://github.com/curran/model). See [runtime unit tests](https://github.com/curran/chiasm/blob/gh-pages/tests/runtimeTest.js) for examples of simple plugins.
 
 The simplest possible plugin module looks like this:
 
