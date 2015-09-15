@@ -8,11 +8,11 @@
 
 [Model.js](https://github.com/curran/model)
 
+ * [HTML Table](http://curran.github.io/model/examples/bootstrapTable)
  * [Linked Scatter Plot & Bar Chart](http://curran.github.io/model-contrib/#/examples/linkedViews) Aug 14, 2014
  * [Stacked Area Chart](http://curran.github.io/model/examples/d3StackedArea/)
  * [Parallel Coordinates](http://curran.github.io/model/examples/d3ParallelCoordinates/)
  * [Force Directed Graph](http://curran.github.io/model/examples/d3ForceDirectedGraph)
- * [HTML Table](http://curran.github.io/model/examples/bootstrapTable)
 
 [![](http://bl.ocks.org/curran/raw/9aafca5fba0c7fde13aa/thumbnail.png)](http://bl.ocks.org/curran/9aafca5fba0c7fde13aa)
 [![](http://curran.github.io/images/model/linkedChoroplethThumb.png)](http://curran.github.io/model/examples/d3LinkedChoropleth/)
