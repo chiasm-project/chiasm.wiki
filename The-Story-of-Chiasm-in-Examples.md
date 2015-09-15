@@ -1,3 +1,5 @@
+[curran.github.io/dashboardScaffoldExample](http://curran.github.io/dashboardScaffoldExample) Prototype from August 2013
+
 [curran.github.io/phd/prototype/](http://curran.github.io/phd/prototype/) Prototype from March 2014 ([code](https://github.com/curran/phd/tree/gh-pages/prototype))
 
 | thumbnail | description  |
