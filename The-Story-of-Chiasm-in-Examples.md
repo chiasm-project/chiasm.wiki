@@ -1,8 +1,8 @@
-[curran.github.io/dashboardScaffoldExample](http://curran.github.io/dashboardScaffoldExample) Prototype from August 2013 ([code](https://github.com/curran/dashboardScaffoldExample))
+[curran.github.io/dashboardScaffoldExample](http://curran.github.io/dashboardScaffoldExample) August 2013 ([code](https://github.com/curran/dashboardScaffoldExample))
 
-[curran.github.io/phd/prototype/](http://curran.github.io/phd/prototype/) Prototype from March 2014 ([code](https://github.com/curran/phd/tree/gh-pages/prototype))
+[curran.github.io/phd/prototype/](http://curran.github.io/phd/prototype/) March 2014 ([code](https://github.com/curran/phd/tree/gh-pages/prototype))
 
-[http://curran.github.io/model/examples/d3LinkedChoropleth/](http://curran.github.io/model/examples/d3LinkedChoropleth/) ([source](https://github.com/curran/model/blob/gh-pages/examples/d3LinkedChoropleth/index.html)) Linked Choropleth Example from November 2014
+[http://curran.github.io/model/examples/d3LinkedChoropleth/](http://curran.github.io/model/examples/d3LinkedChoropleth/) November 2014 ([source](https://github.com/curran/model/blob/gh-pages/examples/d3LinkedChoropleth/index.html))
 
 | thumbnail | description  |
 |---|---|
