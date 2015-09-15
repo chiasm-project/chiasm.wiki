@@ -6,7 +6,7 @@
 
 [Model.js](https://github.com/curran/model)
 
- * [Bar Chart](https://github.com/curran/model/tree/gh-pages/examples/d3BarChart)
+ * [Bar Chart](http://curran.github.io/model/examples/d3BarChart/)
  * [Line Chart](https://github.com/curran/model/tree/gh-pages/examples/d3LineChart)
  * [Scatter Plot](https://github.com/curran/model/tree/gh-pages/examples/d3ScatterPlot)
  * [Linked Scatter Plot & Bar Chart](http://curran.github.io/model-contrib/#/examples/linkedViews) Aug 14, 2014
