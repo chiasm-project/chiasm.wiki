@@ -2,7 +2,7 @@
 
 <a href="https://github.com/curran/portfolio/blob/gh-pages/2013/UserInsightIngressDashboard.pdf?raw=true"><img src="http://curran.github.io/vis2013Tutorial/images/mapDocs6.png"></a>
 
-[curran.github.io/dashboardScaffoldExample](http://curran.github.io/dashboardScaffoldExample) August 2013 ([code](https://github.com/curran/dashboardScaffoldExample))
+[curran.github.io/dashboardScaffoldExample](http://curran.github.io/dashboardScaffoldExample/v0.1.0/index.html) August 2013 ([code](https://github.com/curran/dashboardScaffoldExample))
 
 [curran.github.io/phd/prototype/](http://curran.github.io/phd/prototype/) March 2014 ([code](https://github.com/curran/phd/tree/gh-pages/prototype))
 
