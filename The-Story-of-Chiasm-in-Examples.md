@@ -10,9 +10,9 @@
 
  * [Linked Scatter Plot & Bar Chart](http://curran.github.io/model-contrib/#/examples/linkedViews) Aug 14, 2014
  * [Stacked Area Chart](http://curran.github.io/model/examples/d3StackedArea/)
- * [Parallel Coordinates](https://github.com/curran/model/tree/gh-pages/examples/d3ParallelCoordinates)
- * [Force Directed Graph](https://github.com/curran/model/tree/gh-pages/examples/d3ForceDirectedGraph)
- * [Table](https://github.com/curran/model/tree/gh-pages/examples/bootstrapTable)
+ * [Parallel Coordinates](http://curran.github.io/model/examples/d3ParallelCoordinates/)
+ * [Force Directed Graph](http://curran.github.io/model/examples/examples/d3ForceDirectedGraph)
+ * [HTML Table](http://curran.github.io/model/examples/bootstrapTable)
 
 [![](http://bl.ocks.org/curran/raw/05780c9eb997b86eab76/thumbnail.png)](http://bl.ocks.org/curran/05780c9eb997b86eab76)
 [![](http://bl.ocks.org/curran/raw/9aafca5fba0c7fde13aa/thumbnail.png)](http://bl.ocks.org/curran/9aafca5fba0c7fde13aa)
