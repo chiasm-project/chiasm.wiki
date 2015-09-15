@@ -2,6 +2,8 @@
 
 [curran.github.io/phd/prototype/](http://curran.github.io/phd/prototype/) Prototype from March 2014 ([code](https://github.com/curran/phd/tree/gh-pages/prototype))
 
+[http://curran.github.io/model/examples/d3LinkedChoropleth/](http://curran.github.io/model/examples/d3LinkedChoropleth/) ([source](https://github.com/curran/model/blob/gh-pages/examples/d3LinkedChoropleth/index.html)) Linked Choropleth Example from November 2014
+
 | thumbnail | description  |
 |---|---|
 | [![](http://bl.ocks.org/curran/raw/3f0b1128d74308fc8fe1/thumbnail.png)](http://bl.ocks.org/curran/3f0b1128d74308fc8fe1) | A demo of the Chiasm configuration editor and nested box layout. |
