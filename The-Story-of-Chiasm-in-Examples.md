@@ -1,3 +1,5 @@
+[HTML5 Canvas Code Examples](http://curran.github.io/HTML5Examples/) August 2012
+
 [curran.github.io/dashboardScaffoldExample](http://curran.github.io/dashboardScaffoldExample) August 2013 ([code](https://github.com/curran/dashboardScaffoldExample))
 
 [curran.github.io/phd/prototype/](http://curran.github.io/phd/prototype/) March 2014 ([code](https://github.com/curran/phd/tree/gh-pages/prototype))
