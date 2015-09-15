@@ -7,9 +7,7 @@
 [Model.js](https://github.com/curran/model)
 
  * [Linked Scatter Plot & Bar Chart](http://curran.github.io/model-contrib/#/examples/linkedViews) Aug 14, 2014
- * [Stacked Area Chart](https://github.com/curran/model/tree/gh-pages/examples/d3StackedArea)
- * [Choropleth](https://github.com/curran/model/tree/gh-pages/examples/d3Choropleth)
- * [Linked Choropleth and Line Chart](https://github.com/curran/model/tree/gh-pages/examples/d3LinkedChoropleth)
+ * [Stacked Area Chart](http://curran.github.io/model/examples/d3StackedArea/)
  * [Parallel Coordinates](https://github.com/curran/model/tree/gh-pages/examples/d3ParallelCoordinates)
  * [Force Directed Graph](https://github.com/curran/model/tree/gh-pages/examples/d3ForceDirectedGraph)
  * [Table](https://github.com/curran/model/tree/gh-pages/examples/bootstrapTable)
